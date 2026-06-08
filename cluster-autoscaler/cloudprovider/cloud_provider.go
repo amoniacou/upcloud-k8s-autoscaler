@@ -92,10 +92,10 @@ const (
 	CivoProviderName = "civo"
 	// RancherProviderName gets the provider name of rancher
 	RancherProviderName = "rancher"
-	// UpCloudProviderName gets the provider name of upcloud
-	UpCloudProviderName = "upcloud"
 	// UthoProviderName gets the provider name of utho
 	UthoProviderName = "utho"
+	// UpCloudProviderName gets the provider name of upcloud
+	UpCloudProviderName = "upcloud"
 )
 
 // GpuConfig contains the label, type and the resource name for a GPU.
@@ -372,7 +372,7 @@ func ContainsCustomResources(resources []string) bool {
 	return false
 }
 
-// NodeGroupListToMapById returns a map of node group ID to nonode group
+// NodeGroupListToMapById returns a map of node group ID to node group
 func NodeGroupListToMapById(nodeGroups []NodeGroup) map[string]NodeGroup {
 	result := make(map[string]NodeGroup)
 	for _, nodeGroup := range nodeGroups {
